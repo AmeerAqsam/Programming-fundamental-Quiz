@@ -2,7 +2,7 @@
 
 int main()
 {
-    int n ,number_of_cookies;;
+    int n ,number_of_cookies;
     float price_of_one_cookie=15;
     float box_amount, total_money=0;
     printf("Enter Number Of Box Of Cookies:");
